@@ -1,0 +1,9 @@
+{
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.enable": { "*": false },
+  "editor.formatOnSave": true,
+  "[go]": { "editor.defaultFormatter": "golang.go" },
+  "[typescript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "go.testFlags": ["-v", "-race", "-count=1"],
+  "files.exclude": { "**/.DS_Store": true }
+}

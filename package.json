@@ -1,0 +1,21 @@
+{
+  "name": "js-go",
+  "private": true,
+  "type": "module",
+  "description": "JS + Go: AI'siz kod yozish va LeetCode (2026-12-06 → 2027-02-06)",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "lc": "node scripts/run.mjs lc",
+    "lcgo": "node scripts/run.mjs lcgo",
+    "js": "node scripts/run.mjs js",
+    "go": "node scripts/run.mjs go",
+    "status": "node scripts/run.mjs status",
+    "typecheck": "tsc -p ."
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^5.9.3"
+  }
+}
